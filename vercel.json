@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api-birdeye/:path*",
+      "destination": "https://public-api.birdeye.so/:path*"
+    }
+  ]
+}
